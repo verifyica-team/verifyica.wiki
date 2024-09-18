@@ -41,7 +41,7 @@ Simple (contrived) examples using Verifyica:
 
 ### Q: When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
 
-The JUnit team is working on a solution to the issue. Integrating a solution for the issue in a very mature and widely used project such as JUnit 5 is non-trivial.
+The JUnit team is working on a solution to the issue. Integrating a solution to solve the issue in a very mature and widely used project such as JUnit 5 is non-trivial.
 
 The current _plan_ is to continue project development, regardless of a JUnit 5 solution.
 

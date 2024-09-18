@@ -1,1 +1,1 @@
-[FAQ](https://github.com/antublue/verifyica/wiki)
+[FAQ](https://github.com/antublue/verifyica/wiki/FAQ)

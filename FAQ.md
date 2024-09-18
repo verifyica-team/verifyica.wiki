@@ -2,7 +2,7 @@
 
 The project is going through rapid development.
 
-Using true semantic versioning during rapid development, would result in numerous major version due to API changes.
+Using true semantic versioning during rapid development would result in numerous major version due to API changes.
 
 ---
 

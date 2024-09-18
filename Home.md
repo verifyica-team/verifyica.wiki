@@ -1,1 +1,1 @@
-Welcome to the verifyica wiki!
+[FAQ](https://github.com/antublue/verifyica/wiki)

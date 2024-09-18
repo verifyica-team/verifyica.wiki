@@ -1,0 +1,58 @@
+# FAQ
+
+### Q: Why is the version still `0.0.x`?
+
+The project is going through rapid development.
+
+Using true semantic versioning during rapid development, would result in numerous major version due to API changes.
+
+---
+
+### Q: When will version `1.0.0` be released?
+
+Currently, there is no timeline.
+
+The project is looking for real project usage/feedback around the intercepter (extension) API/implementation to help validate the approach.
+
+---
+
+### Q: Why are older (non-latest) releases deprecated/deprecated so quickly?
+
+In an effort to fix bugs, add features, make API changes, etc. it's easier to focus on the latest codebase to make progress.
+
+---
+
+### Q: Can it replace JUnit 5?
+
+It's an alternative to JUnit 5, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be use in a project. 
+
+The intercepter (extension) model is not compatible with JUnit 5's interceptor/extension model.
+
+---
+
+### Q: Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
+
+Providing a solution to the issue was the initial focus.
+
+Simple (contrived) examples using Verifyica:
+
+- [KafkaTest.java](tests/src/test/java/org/antublue/verifyica/test/testcontainers/KafkaTest.java)
+- [MongoDB.java](tests/src/test/java/org/antublue/verifyica/test/testcontainers/MongoDBTest.java)
+
+---
+
+### Q: When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
+
+The JUnit team is working on a solution to the issue. Integrating a solution for the issue in a very mature and widely used project such as JUnit 5 is non-trivial.
+
+The current _plan_ is to continue project development, regardless of a JUnit 5 solution.
+
+---
+
+Q: How can I help?
+
+The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.
+
+---
+
+Copyright (C) 2024 The Verifyica project authors

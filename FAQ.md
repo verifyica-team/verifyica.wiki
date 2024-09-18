@@ -1,5 +1,3 @@
-# FAQ
-
 ### Q: Why is the version still `0.0.x`?
 
 The project is going through rapid development.

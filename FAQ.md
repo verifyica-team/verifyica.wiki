@@ -47,7 +47,7 @@ The current _plan_ is to continue project development, regardless of a JUnit 5 s
 
 ---
 
-Q: How can I help?
+### Q: How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.
 

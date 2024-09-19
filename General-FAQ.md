@@ -56,7 +56,7 @@ Potentially... but it depends on your specific requirements.
 
 - Scenario execution of test arguments has not been addressed.
   - the test scenario is tested per test argument
-  - when testing multiple test arguments, there is no interdependence between test arguments
+  - when testing multiple test arguments, there is no interdependency between test arguments
 
 - Test methods will need to be ordered via `@Verifyica.Test(order = X)` or `@Verifyica.Order(order = X)` to ensure proper test method ordering
 

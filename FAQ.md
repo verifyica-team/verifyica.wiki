@@ -51,10 +51,14 @@ The current _plan_ is to continue project development, regardless of a JUnit 5 s
 
 Potentially... but it depends on your specific requirements.
 
-- Stepwise execution of test methods will be released in version `0.0.16`.
-  - defined at the test class level using `@Verifyica.Stepwise`
+- Scenario test class support will be released in version `0.0.16`.
+  - defined at the test class level using `@Verifyica.ScenarioTest`
 
-- Stepwise execution of test arguments has not been addressed.
+- Scenario execution of test arguments has not been addressed.
+  - the test scenario is tested per test argument
+  - when testing multiple test arguments, there is no interdependence between test arguments
+
+- Test methods will need to be ordered via `@Verifyica.Test(order = X)` or `@Verifyica.Order(order = X)` to ensure proper test method ordering
 
 ---
 

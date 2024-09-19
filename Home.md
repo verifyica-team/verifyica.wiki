@@ -1,4 +1,4 @@
-# [FAQ](https://github.com/antublue/verifyica/wiki/FAQ)
+# [General FAQ](https://github.com/antublue/verifyica/wiki/General-FAQ)
 
 ---
 

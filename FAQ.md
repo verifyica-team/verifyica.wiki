@@ -66,9 +66,9 @@ Verifyica uses some JUnit Platform code/interfaces to integrate into IntelliJ, M
 
 - [JUnit 5 manual : Test Engines](https://junit.org/junit5/docs/current/user-guide/#test-engines)
 
-The Verifyica test engine paradigms _could possibly_ be implemented in JUnit 5, but that may not be strategic direction/goals of the JUnit 5 project.
+Some of the Verifyica test engine paradigms _could possibly_ be implemented in JUnit 5, but other Verifyica test engine paradigms are completely orthogonal.
 
-Additionally adapting the code, etc. would most likely be more work than re-implementing the code against the JUnit 5 codebase from scratch.
+Adapting the existing code would most likely be more work than re-implementing the Verifyica test engine paradigms using the JUnit 5 codebase.
 
 ---
 

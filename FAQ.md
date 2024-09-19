@@ -58,6 +58,20 @@ Potentially... but it depends on your specific requirements.
 
 ---
 
+### Q: Why don't you add this code to JUnit 5?
+
+JUnit 5 consists of various component (JUnit Platform + JUnit Jupiter + JUnit Vintage.)
+
+Verifyica uses some JUnit Platform code/interfaces to integrate into IntelliJ, Maven, and work with the JUnit 5 Console Launcher, but it's a completely different test engine implementation.
+
+- [JUnit 5 manual : Test Engines](https://junit.org/junit5/docs/current/user-guide/#test-engines)
+
+The Verifyica test engine paradigms _could possibly_ be implemented in JUnit 5, but that may not be strategic direction/goals of the JUnit 5 project.
+
+Additionally adapting the code, etc. would most likely be more work than re-implementing the code against the JUnit 5 codebase from scratch.
+
+---
+
 ### Q: How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.

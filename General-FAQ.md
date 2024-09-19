@@ -66,7 +66,7 @@ Potentially... but it depends on your specific requirements.
 
 JUnit 5 consists of various component (JUnit Platform + JUnit Jupiter + JUnit Vintage.)
 
-Verifyica uses some JUnit Platform code/interfaces to integrate into IntelliJ, Maven, and work with the JUnit 5 Console Launcher, but it's a completely different test engine implementation.
+Verifyica uses some JUnit Platform code/interfaces to integrate into IntelliJ and work with the JUnit 5 Console Launcher, but it's a completely different test engine implementation.
 
 - [JUnit 5 manual : Test Engines](https://junit.org/junit5/docs/current/user-guide/#test-engines)
 

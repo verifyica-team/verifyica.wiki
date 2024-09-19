@@ -47,6 +47,17 @@ The current _plan_ is to continue project development, regardless of a JUnit 5 s
 
 ---
 
+### Q: Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
+
+Potentially... but it depends on your specific requirements.
+
+- Stepwise execution of test methods will be released in version `0.0.16`.
+  - defined at the test class level using `@Verifyica.Stepwise`
+
+- Stepwise execution of test arguments has not been addressed.
+
+---
+
 ### Q: How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.

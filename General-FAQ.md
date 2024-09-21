@@ -1,4 +1,4 @@
-### Q: Why is the version still `0.0.x`?
+### Why is the version still `0.0.x`?
 
 The project is going through rapid development.
 
@@ -6,29 +6,29 @@ Using true semantic versioning during rapid development would result in numerous
 
 ---
 
-### Q: When will version `1.0.0` be released?
+### When will version `1.0.0` be released?
 
 Currently, there is no timeline.
 
-The project is looking for real project usage/feedback around the intercepter (extension) API/implementation to help validate the approach.
+The project is looking for real project usage/feedback around the interceptor (extension) API/implementation to help validate the approach.
 
 ---
 
-### Q: Why are older (non-latest) releases deprecated/deprecated so quickly?
+### Why are older (non-latest) releases deprecated/deprecated so quickly?
 
-In an effort to fix bugs, add features, make API changes, etc. it's easier to focus on the latest codebase to make progress.
+In an effort to fix bugs, add features, make API changes, etc. it's easier to focus on the latest code base to make progress.
 
 ---
 
-### Q: Can it replace JUnit 5?
+### Can it replace JUnit 5?
 
 It's an alternative to JUnit 5, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be use in a project. 
 
-The intercepter (extension) model is not compatible with JUnit 5's interceptor/extension model.
+The interceptor (extension) model is not compatible with JUnit 5's interceptor/extension model.
 
 ---
 
-### Q: Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
+### Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
 
 Yes. Solving the issue was the initial focus of Verifyica.
 
@@ -39,7 +39,7 @@ Simple (contrived) examples using Verifyica:
 
 ---
 
-### Q: When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
+### When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
 
 The plan is to continue project development, regardless of a JUnit 5 solution.
 
@@ -47,7 +47,7 @@ The JUnit team is working on the functionality. Implementation in a very mature 
 
 ---
 
-### Q: Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
+### Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
 
 Yes.
 
@@ -62,7 +62,7 @@ Yes.
 
 ---
 
-### Q: Why don't you add this code to JUnit 5?
+### Why don't you add this code to JUnit 5?
 
 JUnit 5 consists of various component (JUnit Platform + JUnit Jupiter + JUnit Vintage.)
 
@@ -76,7 +76,7 @@ Adapting the existing code would most likely be more work than re-implementing t
 
 ---
 
-### Q: Is Eclipse / VSCode supported?
+### Is Eclipse / VSCode supported?
 
 Currently, no.
 
@@ -95,7 +95,7 @@ An issue has been created for VSCode [Issue 1730](https://github.com/microsoft/v
 
 ---
 
-### Q: How can I help?
+### How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.
 

@@ -76,6 +76,25 @@ Adapting the existing code would most likely be more work than re-implementing t
 
 ---
 
+### Q: Is Eclipse / VSCode supported?
+
+Currently, no.
+
+#### VSCode
+
+An issue has been created for VSCode [Issue 1730](https://github.com/microsoft/vscode-java-test/issues/1730)
+
+- tests are detected
+- tests will run
+- the VSCode test window doesn't show correct test results
+- VSCode has various issues running the standard JUnit 5 (Jupiter) which possible could be related
+
+#### Eclipse
+
+- Initial testing showed issues with how it runs JUnit 5 Platform based test engines
+
+---
+
 ### Q: How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.

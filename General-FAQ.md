@@ -30,7 +30,7 @@ The intercepter (extension) model is not compatible with JUnit 5's interceptor/e
 
 ### Q: Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
 
-Providing a solution to the issue was the initial focus.
+Yes. Solving the issue was the initial focus of Verifyica.
 
 Simple (contrived) examples using Verifyica:
 
@@ -41,22 +41,22 @@ Simple (contrived) examples using Verifyica:
 
 ### Q: When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
 
-The JUnit team is working on a solution to the issue. Integrating a solution to solve the issue in a very mature and widely used project such as JUnit 5 is non-trivial.
+The plan is to continue project development, regardless of a JUnit 5 solution.
 
-The current _plan_ is to continue project development, regardless of a JUnit 5 solution.
+The JUnit team is working on the functionality. Implementation in a very mature and widely used project such as JUnit 5 is non-trivial.
 
 ---
 
 ### Q: Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
 
-Potentially... but it depends on your specific requirements.
+Yes.
 
-- Scenario test class support will be released in version `0.0.16`.
+- Scenario test class support was released in version `0.0.16`.
   - defined at the test class level using `@Verifyica.ScenarioTest`
 
 - Scenario execution of test arguments has not been addressed.
   - the test scenario is tested per test argument
-  - when testing multiple test arguments, there is no interdependency between test arguments
+  - a test scenario failure for one test argument doesn't skip testing the test scenario for remaining test arguments
 
 - Test methods will need to be ordered via `@Verifyica.Test(order = X)` or `@Verifyica.Order(order = X)` to ensure proper test method ordering
 

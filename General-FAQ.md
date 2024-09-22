@@ -95,6 +95,14 @@ An issue has been created for VSCode [Issue 1730](https://github.com/microsoft/v
 
 ---
 
+### I see a class/classes (`org.antublue.verifyica.engine.*`) in the `Engine` module that may be useful... can I use them in tests?
+
+Only use classes in the `API` module.
+
+Classes in the `Engine` module are considered internal and can/will change.
+
+---
+
 ### How can I help?
 
 The GitHub Insights traffic / Maven Central statistics show increasing project interest, but real usage and feedback is invaluable.

@@ -54,11 +54,23 @@ Yes.
 - Scenario test class support was released in version `0.0.16`.
   - defined at the test class level using `@Verifyica.ScenarioTest`
 
-- Scenario execution of test arguments has not been addressed.
+- Scenario execution of test **arguments** has not been addressed.
   - the test scenario is tested per test argument
   - a test scenario failure for one test argument doesn't skip testing the test scenario for remaining test arguments
 
 - Test methods will need to be ordered via `@Verifyica.Test(order = X)` or `@Verifyica.Order(order = X)` to ensure proper test method ordering
+
+---
+
+### I would rather use a dependency paradigm instead of an order paradigm for scenario tests
+
+Scenario testing with a dependency paradigm annotation is targeted for a future release. (TBD)
+
+In the interim, you can use a test class defined `EngineInterceptor` to order test methods however you would like.
+
+Example usage of an `EngineInterceptor` that reverses test method order:
+
+- [EngineInterceptorTest2.java](https://github.com/antublue/verifyica/tests/src/test/java/org/antublue/verifyica/test/interceptor/engine/EngineInterceptorTest2.java)
 
 ---
 

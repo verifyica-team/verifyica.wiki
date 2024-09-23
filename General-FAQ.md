@@ -1,3 +1,7 @@
+### How do I pronounce Verifyica?
+
+[verifyica.mp3](https://github.com/antublue/verifyica/raw/refs/heads/main/assets/verifyica.mp3)
+
 ### Why is the version still `0.0.x`?
 
 The project is going through rapid development.

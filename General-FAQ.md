@@ -34,8 +34,8 @@ Yes. Solving the issue was the initial focus of Verifyica.
 
 Simple (contrived) examples using Verifyica:
 
-- [KafkaTest.java](tests/src/test/java/org/antublue/verifyica/test/testcontainers/KafkaTest.java)
-- [MongoDB.java](tests/src/test/java/org/antublue/verifyica/test/testcontainers/MongoDBTest.java)
+- [KafkaTest.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/testcontainers/KafkaTest.java)
+- [MongoDB.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/testcontainers/MongoDBTest.java)
 
 ---
 
@@ -62,15 +62,19 @@ Yes.
 
 ---
 
-### I would rather use a dependency paradigm instead of an order paradigm for scenario tests
+### I would rather use a next step (top down) or dependency (bottom up) paradigm instead of a declared order paradigm for scenario tests
 
-Scenario testing with a dependency paradigm annotation is targeted for a future release. (TBD)
+You can implement test method ordering however you want using an `EngineInterceptor`.
 
-In the interim, you can use a test class defined `EngineInterceptor` to order test methods however you would like.
+`@Verify.ScenarioTest` just defines how to handle execution of remaining test methods after a failed test method execution.
+
+Example usage of an `EngineIntercepter` that orders test methods based on a `Step` annotation:
+
+- [ScenarioTest2.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/scenario/step/ScenarioTest2.java)
 
 Example usage of an `EngineInterceptor` that reverses test method order:
 
-- [EngineInterceptorTest2.java](https://github.com/antublue/verifyica/tests/src/test/java/org/antublue/verifyica/test/interceptor/engine/EngineInterceptorTest2.java)
+- [EngineInterceptorTest2.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/interceptor/engine/EngineInterceptorTest2.java)
 
 ---
 

@@ -78,6 +78,24 @@ Example usage of an `EngineInterceptor` that reverses test method order:
 
 ---
 
+### Is there a `CsvSource`? `JsonSource`? `TextFileSource`?
+
+No. While it would be possible to create a `CsvSource`, `JsonSource`, `TextFileSource`, etc... the specifics are very test dependent.
+
+- which CSV parser?
+  - default options?
+- which JSON parser?
+  - default options?
+
+`Argument` is a generic class and can be used to create any type of test argument source using the `of` method
+
+```java
+static <T> Argument<T> of(String name, T payload)
+```
+
+
+---
+
 ### Why don't you add this code to JUnit 5?
 
 JUnit 5 consists of various component (JUnit Platform + JUnit Jupiter + JUnit Vintage.)

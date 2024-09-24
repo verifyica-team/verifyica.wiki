@@ -53,12 +53,14 @@ The JUnit team is working on the functionality. Implementation in a very mature 
 
 ### Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
 
-Yes.
+Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the test argument level by default.
 
-- Scenario test class support was released in version `0.0.16`.
-  - defined at the test class level using `@Verifyica.ScenarioTest`
+- for a test class
+  - order the test methods
+  - execute the test methods sequentially
+  - if a test method fails, remaining test methods are skipped
 
-- Scenario execution of test **arguments** has not been addressed.
+- Scenario test execution of test **arguments** has not been addressed.
   - the test scenario is tested per test argument
   - a test scenario failure for one test argument doesn't skip testing the test scenario for remaining test arguments
 
@@ -70,15 +72,13 @@ Yes.
 
 You can implement test method ordering however you want using an `EngineInterceptor`.
 
-`@Verify.ScenarioTest` just defines how to handle execution of remaining test methods after a failed test method execution.
+With the upcoming `0.0.18` release, a new annotation `@Verifyica.Step(id = "X", nextId = "Y")` is being introduced to alow a _next step_ (top down) test method ordering approach.
 
-Example usage of an `EngineIntercepter` that orders test methods based on a `Step` annotation:
+---
 
-- [ScenarioTest2.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/scenario/step/ScenarioTest2.java)
+### I need some test classes to execute all test methods (i.e. I don't want _scenario_ testing)
 
-Example usage of an `EngineInterceptor` that reverses test method order:
-
-- [EngineInterceptorTest2.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/interceptor/engine/EngineInterceptorTest2.java)
+No problem. With the upcoming `0.0.18` release, you can used the `@Verifyica.IndependentTests` annotation on the test class to disable the _scenario_ test behavior.
 
 ---
 

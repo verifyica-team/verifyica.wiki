@@ -70,15 +70,26 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ### I would rather use a next step (top down) or dependency (bottom up) paradigm instead of a declared order paradigm for scenario tests
 
+The `@Verifyica.Step(id = "X", nextId = "Y")` test method annotation allows you to define top down test method execution order. 
+
+- Defines a DAG (Directed Acyclic Graph)
+- Test methods that are not part of the DAG, are executed after the DAG
+
 You can implement test method ordering however you want using an `EngineInterceptor`.
 
-With the upcoming `0.0.18` release, a new annotation `@Verifyica.Step(id = "X", nextId = "Y")` is being introduced to alow a _next step_ (top down) test method ordering approach.
+Example:
+
+A bottom up dependency approach using a customer test method annotation
+
+- method 1 has no dependencies
+- method 2 depends on method 1
+- method 3 depends on method 2
 
 ---
 
 ### I need some test classes to execute all test methods (i.e. I don't want _scenario_ testing)
 
-No problem. With the upcoming `0.0.18` release, you can used the `@Verifyica.IndependentTests` annotation on the test class to disable the _scenario_ test behavior.
+You can used the `@Verifyica.IndependentTests` annotation on the test class to disable _scenario_ test method execution behavior.
 
 ---
 
@@ -114,9 +125,11 @@ Adapting the existing code would most likely be more work than re-implementing t
 
 ---
 
-### Is Eclipse / VSCode supported?
+### Is Eclipse / VSCode / NetBeans supported?
 
-Currently, no.
+Currently, there are issues with the tools that would have to be addressed by those projects.
+
+Verifyica is implemented use JUnit 5 Platform test engine semantics for custom test engines.
 
 #### VSCode
 
@@ -125,11 +138,15 @@ An issue has been created for VSCode [Issue 1730](https://github.com/microsoft/v
 - tests are detected
 - tests will run
 - the VSCode test window doesn't show correct test results
-- VSCode has various issues running the standard JUnit 5 (Jupiter) which possible could be related
+- VSCode has various issues running the JUnit 5 (Jupiter) parameterized tests which possible could be related
 
 #### Eclipse
 
 - Initial testing showed issues with how it runs JUnit 5 Platform based test engines
+
+### NetBeans
+
+- NetBeans has not been tested
 
 ---
 

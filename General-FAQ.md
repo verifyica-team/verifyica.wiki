@@ -93,14 +93,13 @@ You can used the `@Verifyica.IndependentTests` annotation on the test class to d
 
 ---
 
-### Is there a `CsvSource`? `JsonSource`? `TextFileSource`?
+### Is there a `CsvSource`? `JsonSource`? `YamlSource`? `TextFileSource`, etc. ?
 
-No. While it would be possible to create a `CsvSource`, `JsonSource`, `TextFileSource`, etc... the specifics are very test dependent.
+No. While it would be possible to create a `CsvSource`, `JsonSource`, `YamlSource`, `TextFileSource`, etc... the specifics are very test dependent.
 
-- which CSV parser?
-  - default options?
-- which JSON parser?
-  - default options?
+- which library to use? ... everyone uses something different
+- which options do you allow? ... CSV with or with quotes
+- etc.
 
 `Argument` is a generic class and can be used to create any type of test argument source using the `of` method
 

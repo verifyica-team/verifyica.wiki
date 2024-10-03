@@ -68,6 +68,33 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ---
 
+### Why did you remove `@Verify.Step` to order methods?
+
+It was confusing and cumbersome.
+
+While it worked, creating a single directed acyclic graph (DAG) is easy, if well defined.
+
+Handling the execution order of test methods (possibly with conflicting `@Verify.Order` annotations) is more test developer work than just using `@Verifyica.Order`
+
+i.e. missing ids, typos in ids, etc.
+
+What is the correct behavior for configuration resulting in multiple DAGs?
+What DAG should be executed first?
+Are they dependent?
+
+---
+
+### Why did you remove test class filtering / test method ordering? `ClassDefinition` and `MethodDefinition`?
+
+For a general purpose test engine, these made sense. But if you combine the concept of scenario tests, it allowed any `ClassInterceptor` to change the test scenario intent.
+
+i.e. a poorly or incorrectly `ClassInterceptor` could change or apply incorrect logic breaking the intent of the test author.
+
+Why is my test method order incorrect?
+Why is my test method being ignored/skipped?
+
+---
+
 ### Is there a `CsvSource`? `JsonSource`? `YamlSource`? `TextFileSource`, etc. ?
 
 No. While it would be possible to create a `CsvSource`, `JsonSource`, `YamlSource`, `TextFileSource`, etc... the specifics are very test dependent.

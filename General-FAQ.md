@@ -2,7 +2,7 @@
 
 [verifyica.mp3](https://github.com/antublue/verifyica/raw/refs/heads/main/assets/verifyica.mp3)
 
-### Why is the version still `0.0.x`?
+### Why is the version still `0.x.x`?
 
 The project is going through rapid development.
 
@@ -26,7 +26,7 @@ In an effort to fix bugs, add features, make API changes, etc. it's easier to fo
 
 ### Can it replace JUnit 5?
 
-It's an alternative to JUnit 5, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be use in a project. 
+It's an alternative to JUnit 5 in some scenarios, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be use in a project. 
 
 The interceptor (extension) model is not compatible with JUnit 5's interceptor/extension model.
 
@@ -34,12 +34,12 @@ The interceptor (extension) model is not compatible with JUnit 5's interceptor/e
 
 ### Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
 
-Yes. Solving the issue was the initial focus of Verifyica.
+Yes. Solving this specific issue for another opensource project with the reason the Verifyica project was created.
 
 Simple (contrived) examples using Verifyica:
 
-- [KafkaTest.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/testcontainers/KafkaTest.java)
-- [MongoDB.java](https://github.com/antublue/verifyica/blob/main/tests/src/test/java/org/antublue/verifyica/test/testcontainers/MongoDBTest.java)
+- [KafkaTest.java](https://github.com/antublue/verifyica/blob/main/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
+- [MongoDB.java](https://github.com/antublue/verifyica/blob/main/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
 
 ---
 
@@ -64,32 +64,7 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
   - the test scenario is tested per test argument
   - a test scenario failure for one test argument doesn't skip testing the test scenario for remaining test arguments
 
-- Test methods will need to be ordered via `@Verifyica.Test(order = X)` or `@Verifyica.Order(order = X)` to ensure proper test method ordering
-
----
-
-### I would rather use a next step (top down) or dependency (bottom up) paradigm instead of a declared order paradigm for scenario tests
-
-The `@Verifyica.Step(id = "X", nextId = "Y")` test method annotation allows you to define top down test method execution order. 
-
-- Defines a DAG (Directed Acyclic Graph)
-- Test methods that are not part of the DAG, are executed after the DAG
-
-You can implement test method ordering however you want using an `EngineInterceptor`.
-
-Example:
-
-A bottom up dependency approach using a customer test method annotation
-
-- method 1 has no dependencies
-- method 2 depends on method 1
-- method 3 depends on method 2
-
----
-
-### I need some test classes to execute all test methods (i.e. I don't want _scenario_ testing)
-
-You can used the `@Verifyica.IndependentTests` annotation on the test class to disable _scenario_ test method execution behavior.
+- Test methods should be ordered using the `@Verifyica.Order` annotation to ensure proper test method ordering.
 
 ---
 
@@ -106,7 +81,6 @@ No. While it would be possible to create a `CsvSource`, `JsonSource`, `YamlSourc
 ```java
 static <T> Argument<T> of(String name, T payload)
 ```
-
 
 ---
 
@@ -149,7 +123,7 @@ An issue has been created for VSCode [Issue 1730](https://github.com/microsoft/v
 
 ---
 
-### I see a class/classes (`org.antublue.verifyica.engine.*`) in the `Engine` module that may be useful... can I use them in tests?
+### I see a class/classes (`org.verifyica.engine.*`) in the `Engine` module that may be useful... can I use them in tests?
 
 Only use classes in the `API` module.
 

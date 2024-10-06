@@ -38,8 +38,8 @@ Yes. Solving this specific issue for another opensource project with the reason 
 
 Simple (contrived) examples using Verifyica:
 
-- [KafkaTest.java](https://github.com/antublue/verifyica/blob/main/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
-- [MongoDB.java](https://github.com/antublue/verifyica/blob/main/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
+- [KafkaTest.java](https://github.com/antublue/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
+- [MongoDB.java](https://github.com/antublue/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
 
 ---
 

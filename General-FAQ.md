@@ -1,6 +1,6 @@
 ### How do I pronounce Verifyica?
 
-[verifyica.mp3](https://github.com/antublue/verifyica/raw/refs/heads/main/assets/verifyica.mp3)
+[verifyica.mp3](https://github.com/verifyica-team/verifyica/raw/refs/heads/main/assets/verifyica.mp3)
 
 ### Why is the version still `0.x.x`?
 
@@ -38,8 +38,8 @@ Yes. Solving this specific issue for another opensource project with the reason 
 
 Simple (contrived) examples using Verifyica:
 
-- [KafkaTest.java](https://github.com/antublue/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
-- [MongoDB.java](https://github.com/antublue/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
+- [KafkaTest.java](https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
+- [MongoDB.java](https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
 
 ---
 

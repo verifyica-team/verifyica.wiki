@@ -26,7 +26,7 @@ In an effort to fix bugs, add features, make API changes, etc. it's easier to fo
 
 ### Can it replace JUnit 5?
 
-It's an alternative to JUnit 5 in some scenarios, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be use in a project. 
+It's an alternative to JUnit 5 in some scenarios, but is not a project goal to try to "replace" JUnit 5. Both JUnit 5 tests and Verifyica tests can be used in a project.
 
 The interceptor (extension) model is not compatible with JUnit 5's interceptor/extension model.
 

@@ -78,9 +78,9 @@ Handling the execution order of test methods (possibly with conflicting `@Verify
 
 i.e. missing ids, typos in ids, etc.
 
-What is the correct behavior for configuration resulting in multiple DAGs?
-What DAG should be executed first?
-Are they dependent?
+- What is the correct behavior for configuration resulting in multiple DAGs?
+- What DAG should be executed first?
+- Are they dependent?
 
 ---
 
@@ -90,8 +90,8 @@ For a general purpose test engine, these made sense. But if you combine the conc
 
 i.e. a poorly or incorrectly `ClassInterceptor` could change or apply incorrect logic breaking the intent of the test author.
 
-Why is my test method order incorrect?
-Why is my test method being ignored/skipped?
+- Why is my test method order incorrect?
+- Why is my test method being ignored/skipped?
 
 ---
 
@@ -99,8 +99,10 @@ Why is my test method being ignored/skipped?
 
 No. While it would be possible to create a `CsvSource`, `JsonSource`, `YamlSource`, `TextFileSource`, etc... the specifics are very test dependent.
 
-- which library to use? ... everyone uses something different
-- which options do you allow? ... CSV with or with quotes
+- Which library to use?
+  - everyone uses something different
+- Which options do you allow?
+  - CSV with or with quotes
 - etc.
 
 `Argument` is a generic class and can be used to create any type of test argument source using the `of` method

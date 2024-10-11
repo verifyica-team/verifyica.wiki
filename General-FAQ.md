@@ -66,6 +66,22 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 - Test methods should be ordered using the `@Verifyica.Order` annotation to ensure proper test method ordering.
 
+--- How to skip execution of a test method?
+
+`SkipExecution` allows for skipping a test method, reporting it as skipped.
+
+Example:
+
+```java
+    @Verifyica.Test
+    public void test(Integer argument) throws Throwable {
+        // Skips execution if the argument is event
+        SkipExecution.ifTrue(argument % 2 == 0);
+
+        assertThat(argumentContext.getTestArgument().getPayload(Integer.class) % 2).isOdd();
+    }
+```
+
 ---
 
 ### Why did you remove `@Verify.Step` to order methods?

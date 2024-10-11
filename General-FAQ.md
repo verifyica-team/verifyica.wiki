@@ -66,7 +66,9 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 - Test methods should be ordered using the `@Verifyica.Order` annotation to ensure proper test method ordering.
 
---- How to skip execution of a test method?
+---
+
+### How to skip execution of a test method?
 
 `SkipExecution` allows for skipping a test method, reporting it as skipped.
 

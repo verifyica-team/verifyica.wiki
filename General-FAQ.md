@@ -184,4 +184,4 @@ The GitHub Insights traffic / Maven Central statistics show increasing project i
 
 ---
 
-Copyright (C) 2024 The Verifyica project authors
+Copyright (C) 2024-present Verifyica project authors and contributors

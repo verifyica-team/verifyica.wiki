@@ -70,19 +70,50 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ### How to skip execution of a test method?
 
-`SkipExecution` allows for skipping a test method, reporting it as skipped.
+`Execution` has static methods to throw an `Execution.ExecutionSkippedException` to skip execution, reporting it as skipped.
 
 Example:
 
 ```java
     @Verifyica.Test
     public void test(Integer argument) throws Throwable {
-        // Skips execution if the argument is event
-        SkipExecution.ifTrue(argument % 2 == 0);
+        // Skips execution if the argument is even
+        Execution.skipIfCondition(argument % 2 == 0);
 
-        assertThat(argumentContext.getTestArgument().getPayload(Integer.class) % 2).isOdd();
+        assertThat(argumentContext.testArgument().payload(Integer.class) % 2).isOdd();
     }
 ```
+
+---
+
+### My `ThreadLocal` is null. Why?
+
+Verifyica has two thread pools:
+
+- test class thread pool
+- test argument thread pool
+
+A thread from the test class thread pool is allocated and used to create the test class, run `@Verifyica.Prepare`, `@Verifyica.Conclude`, and `close()` (if the class implements `AutoClosable`) methods.
+
+If argument supplier parallelism is `1`...
+
+- `@Verifyica.BeforeAll`
+- `@Verifyica.BeforeEach`
+- `@Verifyica.Test`
+- `@Verifyica.AfterEach`
+- `@Verifyica.AfterAll`
+
+... are all executed on the previously allocated test class thread pool. (i.e. same thread)
+
+If argument supplier parallelism is greater than `1`...
+
+- `@Verifyica.BeforeAll`
+- `@Verifyica.BeforeEach`
+- `@Verifyica.Test`
+- `@Verifyica.AfterEach`
+- `@Verifyica.AfterAll`
+
+... are ran on a thread allocated from the test argument thread pool.
 
 ---
 

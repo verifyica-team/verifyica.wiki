@@ -68,6 +68,21 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ---
 
+### Definiing test method ordering using the `@Verifyica.Order` annotation is cumbersome. Is there an alternative way?
+
+Yes. Starting with `0.5.2-post` (development branch) two new experimental annotations have been added to define ordering.
+
+- `@Verifyica.Experimental.DependsOn`
+- `@Verifyica.Experimental.DependsOns`
+
+Test method ordering algorithm...
+
+1. order by test method `@Verifyica.DisplayName` annotation, failing back to test method name.
+2. order by test method `@Verifyica.Order` annotation
+3. order by test method `@Verifyica.Experimental.DependsOn` / `@Verifyica.Experimental.DependsOn` annotations
+
+---
+
 ### How to skip execution of a test method?
 
 `Execution` has static methods to throw an `Execution.ExecutionSkippedException` to skip execution, reporting it as skipped.
@@ -114,22 +129,6 @@ If argument supplier parallelism is greater than `1`...
 - `@Verifyica.AfterAll`
 
 ... are ran on a thread allocated from the test argument thread pool.
-
----
-
-### Why did you remove `@Verify.Step` to order methods?
-
-It was confusing and cumbersome.
-
-While it worked, creating a single directed acyclic graph (DAG) is easy, if well defined.
-
-Handling the execution order of test methods (possibly with conflicting `@Verify.Order` annotations) is more test developer work than just using `@Verifyica.Order`
-
-i.e. missing ids, typos in ids, etc.
-
-- What is the correct behavior for configuration resulting in multiple DAGs?
-- What DAG should be executed first?
-- Are they dependent?
 
 ---
 

@@ -70,16 +70,16 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ### Definiing test method ordering using the `@Verifyica.Order` annotation is cumbersome. Is there an alternative way?
 
-Yes. Starting with `0.5.2-post` (development branch) two new experimental annotations have been added to define ordering.
+Yes. Starting with `0.5.2-post` (development branch) two new annotations have been added to define ordering.
 
 - `@Verifyica.Experimental.DependsOn`
 - `@Verifyica.Experimental.DependsOns`
 
 Test method ordering algorithm...
 
-1. order by test method `@Verifyica.DisplayName` annotation, failing back to test method name.
-2. order by test method `@Verifyica.Order` annotation
-3. order by test method `@Verifyica.Experimental.DependsOn` / `@Verifyica.Experimental.DependsOn` annotations
+1. order test methods by `@Verifyica.DisplayName` annotation (the default display name is the full method name).
+2. order test methods by `@Verifyica.Order` annotation
+3. order test methods by `@Verifyica.Experimental.DependsOn` / `@Verifyica.Experimental.DependsOn` annotations
 
 ---
 

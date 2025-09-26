@@ -34,7 +34,7 @@ The interceptor (extension) model is not compatible with JUnit 5's interceptor/e
 
 ### Can it solve JUnit 5 [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
 
-Yes. Solving this specific issue for another opensource project with the reason the Verifyica project was created.
+Yes. Solving this specific issue for another opensource project was the reason the Verifyica project was created.
 
 Simple (contrived) examples using Verifyica:
 
@@ -43,11 +43,17 @@ Simple (contrived) examples using Verifyica:
 
 ---
 
-### When JUnit 5 solves [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878) will the project be abandoned?
+### Didn't JUnit 5 resolve [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878)?
 
-The plan is to continue project development, regardless of a JUnit 5 solution.
+The JUnit team has implement functionality to resolve [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878).
 
-The JUnit team is working on the functionality. Implementation in a very mature and widely used project such as JUnit 5 is non-trivial.
+Verifyica has some other features not yet implemented in JUnit5"
+
+- Scenario testing
+- Per test class defined parallelism configuration
+- Virtual thread support (Java 21+)
+
+The plan is to continue project development.
 
 ---
 
@@ -68,7 +74,7 @@ Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the t
 
 ---
 
-### Definiing test method ordering using the `@Verifyica.Order` annotation is cumbersome. Is there an alternative way?
+### Defining test method ordering using the `@Verifyica.Order` annotation is cumbersome. Is there an alternative way?
 
 Yes. Starting with version `0.6.0` two new annotations have been added to define ordering.
 

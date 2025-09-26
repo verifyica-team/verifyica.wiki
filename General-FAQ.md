@@ -52,6 +52,7 @@ Verifyica has some other features not yet implemented in JUnit5"
 - Scenario testing
 - Per test class defined parallelism configuration
 - Virtual thread support (Java 21+)
+- `DependsOn` (experimental in Verifyica)
 
 The plan is to continue project development.
 

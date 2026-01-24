@@ -58,6 +58,12 @@ The plan is to continue project development.
 
 ---
 
+### The Project isn't getting many changes... is it dead?
+
+Not at all. The core goals have been met and work.
+
+---
+
 ### Can it solve JUnit 5 [Issue 48 : Introduce first-class support for scenario tests](https://github.com/junit-team/junit5/issues/48)?
 
 Yes. Starting with the `0.0.17` release, _scenario_ tests are supported at the test argument level by default.

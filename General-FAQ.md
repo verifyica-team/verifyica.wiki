@@ -2,26 +2,6 @@
 
 [verifyica.mp3](https://github.com/verifyica-team/verifyica/raw/refs/heads/main/assets/verifyica.mp3)
 
-### Why is the version still `0.x.x`?
-
-The project is going through rapid development.
-
-Using true semantic versioning during rapid development would result in numerous major versions due to API and feature changes.
-
----
-
-### When will version `1.0.0` be released?
-
-Currently, there is no timeline.
-
-The project is looking for real project usage/feedback around the interceptor (extension) API/implementation to help validate the approach.
-
----
-
-### Why are older (non-latest) releases deprecated/deprecated so quickly?
-
-In an effort to fix bugs, add features, make API changes, etc. it's easier to focus on the latest code base to make progress.
-
 ---
 
 ### Can it replace JUnit 5?

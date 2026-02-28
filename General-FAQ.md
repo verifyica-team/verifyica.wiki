@@ -27,6 +27,8 @@ Simple (contrived) examples using Verifyica:
 
 The JUnit team has implement functionality to resolve [Issue 878 : Introduce support for parameterized containers (classes, records, etc)](https://github.com/junit-team/junit5/issues/878).
 
+Based on testing, JUnit 6 parameterized test functionality can't implement the [lifecycle](https://www.verifyica.org/docs/core-concepts/lifecycle/) in the same way as Verifyica.
+
 Verifyica has some other features not yet implemented in JUnit5"
 
 - Scenario testing

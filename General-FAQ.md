@@ -18,8 +18,8 @@ Yes. Solving this specific issue for another opensource project was the reason t
 
 Simple (contrived) examples using Verifyica:
 
-- [KafkaTest.java](https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java)
-- [MongoDB.java](https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/MongoDBTest.java)
+- [KafkaTest.java][(https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/KafkaTest.java](https://github.com/verifyica-team/verifyica/blob/main/examples/src/test/java/org/verifyica/examples/testcontainers/kafka/KafkaTest.java))
+- [MongoDB.java](https://github.com/verifyica-team/verifyica/blob/development/examples/src/test/java/org/verifyica/examples/testcontainers/mongodb/MongoDBTest.java)
 
 ---
 
